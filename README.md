@@ -28,4 +28,4 @@ I used generative AI tools, including ChatGPT, to assist with understanding mach
 
 ## the Project Notebooks<br>
 
-[(YOUR_GOOGLE_DRIVE_LINK)<br>](https://drive.google.com/drive/folders/1P7-sbaW5TyTZD1Dthw-8-AhsyYSyJBWl?usp=drive_link)
+[Link to Project on Google](https://drive.google.com/drive/folders/1P7-sbaW5TyTZD1Dthw-8-AhsyYSyJBWl?usp=drive_link)
