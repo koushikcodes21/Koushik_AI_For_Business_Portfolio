@@ -26,6 +26,6 @@ I used generative AI tools, including ChatGPT, to assist with understanding mach
 - Project 6 Chapter 10: Artificial Neural Networks<br>
 - Project 7 Chapter 16: Natural Language Processing<br>
 
-## the Project Notebooks<br>
+ ## Link to the Project Notebooks<br>
 
 [Link to Project on Google](https://drive.google.com/drive/folders/1P7-sbaW5TyTZD1Dthw-8-AhsyYSyJBWl?usp=drive_link)
